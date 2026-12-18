@@ -1,0 +1,15 @@
+{
+  "name": "ls-agi-dev-enxuto",
+  "description": "A short coding method for Claude Code: root cause before fixing, test before code, evidence before saying \"done\".",
+  "owner": {
+    "name": "LS AGI Brasil"
+  },
+  "plugins": [
+    {
+      "name": "dev-enxuto",
+      "source": "./",
+      "description": "A short coding method for Claude Code: root cause before fixing, test before code, evidence before saying \"done\".",
+      "version": "1.0.0"
+    }
+  ]
+}

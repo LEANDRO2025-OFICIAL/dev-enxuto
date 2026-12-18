@@ -1,0 +1,20 @@
+{
+  "name": "dev-enxuto",
+  "version": "1.0.0",
+  "description": "A short coding method for Claude Code: root cause before fixing, test before code, evidence before saying \"done\".",
+  "author": {
+    "name": "LS AGI Brasil"
+  },
+  "homepage": "https://github.com/LEANDRO2025-OFICIAL/dev-enxuto",
+  "repository": "https://github.com/LEANDRO2025-OFICIAL/dev-enxuto",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "claude-skills",
+    "agent-skills",
+    "tdd",
+    "debugging",
+    "code-quality",
+    "developer-tools"
+  ]
+}
